@@ -1,0 +1,8 @@
+D:\Lân\C#\Bai1\bin\Debug\ConsoleApp1.exe.config
+D:\Lân\C#\Bai1\bin\Debug\ConsoleApp1.exe
+D:\Lân\C#\Bai1\bin\Debug\ConsoleApp1.pdb
+D:\Lân\C#\Bai1\obj\Debug\Bai1.csproj.AssemblyReference.cache
+D:\Lân\C#\Bai1\obj\Debug\Bai1.csproj.CoreCompileInputs.cache
+D:\Lân\C#\Bai1\obj\Debug\ConsoleApp1.exe
+D:\Lân\C#\Bai1\obj\Debug\ConsoleApp1.pdb
+D:\Lân\C#\Bai1\obj\Debug\ConsoleApp1.exe.config
